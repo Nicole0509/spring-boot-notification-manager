@@ -2,12 +2,15 @@ package org.example.notificationsystem;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
 
 @SpringBootApplication
 public class NotificationSystemApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(NotificationSystemApplication.class, args);
+        ApplicationContext context = SpringApplication.run(NotificationSystemApplication.class, args);
+        var notificationManager = context.getBean(NotificationManager.class);
+        notificationManager.sendNotification("Hello World");
     }
 
 }

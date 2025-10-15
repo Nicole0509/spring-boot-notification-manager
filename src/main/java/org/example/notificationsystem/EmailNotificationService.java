@@ -1,0 +1,12 @@
+package org.example.notificationsystem;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class EmailNotificationService implements NotificationService {
+    @Override
+    public void send(String message) {
+        System.out.println("EMAIL NOTIFICATION");
+        System.out.println("Message says: " + message);
+    }
+}
