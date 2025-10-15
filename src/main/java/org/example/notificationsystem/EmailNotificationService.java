@@ -2,7 +2,7 @@ package org.example.notificationsystem;
 
 import org.springframework.stereotype.Service;
 
-@Service
+@Service("email")
 public class EmailNotificationService implements NotificationService {
     @Override
     public void send(String message) {
